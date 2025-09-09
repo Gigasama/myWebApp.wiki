@@ -6,3 +6,4 @@ Controller là thành phần trung gian xử lý logic nghiệp vụ của ứng
 
 View (Giao diện):
 View là phần hiển thị dữ liệu ra cho người dùng. Đây là nơi chứa các file HTML, CSS, JavaScript hoặc các template động để trình bày nội dung do controller cung cấp. View giúp người dùng tương tác trực quan với ứng dụng.
+![alt](https://media.geeksforgeeks.org/wp-content/uploads/20220224160807/Model1.png)
