@@ -18,3 +18,5 @@ So với Controller thông thường, API Controller thường:
 Trả về JSON Response thay vì View.
 
 Sử dụng Resource Controller để tự động tạo sẵn các phương thức CRUD.
+Code:
+Demo:
